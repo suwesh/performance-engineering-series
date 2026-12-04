@@ -8,3 +8,4 @@ contains artifacts and evidence for the technical report <a href="https://doi.or
 contains artifacts and evidence for the technical report <a href="https://arxiv.org/abs/2609.35188">Beneath the Tokens: A Performance Engineering Study of Multi-Token Prediction in GPU-Accelerated LLM Inference</a>.
 
 ### 3. `fortran-simd-tiger-lake`
+contains artifacts and evidence for the technical report <a href="https://arxiv.org/abs/2612.04381">GFortran and ifx SIMD Performance on Intel Tiger Lake</a>.
